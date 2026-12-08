@@ -16,6 +16,7 @@
    
 //     return true
 // };
+
 var isPalindrome = function(head) {
     let slow=head
     let fast = head
@@ -33,7 +34,7 @@ var isPalindrome = function(head) {
     prev= current
     current= store
    }
-   let curr=head
+   let curr=head;
   while(prev != null && curr!=null){
      if(prev.val !=curr.val){
     return false
@@ -41,5 +42,5 @@ var isPalindrome = function(head) {
     curr=curr.next
     prev= prev.next
   }
-  return true
+  return true;
 };
